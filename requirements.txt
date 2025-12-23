@@ -1,0 +1,7 @@
+streamlit
+chromadb
+feedparser
+requests
+schedule
+watchdog
+scikit-learn
